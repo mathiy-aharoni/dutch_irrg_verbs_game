@@ -1,0 +1,26 @@
+timestamp,infinitive,category,user_input,correct_answer
+2026-01-04 17:08:01,verlaten: to leave,Past Singular,verloor,verliet
+2026-01-04 17:08:04,verlaten: to leave,Past Plural,verloren,verlieten
+2026-01-04 17:08:08,verlaten: to leave,Participle,verlieten,verlaten
+2026-01-04 17:08:19,steken: to sting,Past Singular,stook,stak
+2026-01-04 17:08:25,steken: to sting,Participle,gesteken,gestoken
+2026-01-04 17:08:34,moeten: to have to,Past Singular,mocht,moest
+2026-01-04 17:08:41,moeten: to have to,Participle,gemoesten,gemoeten
+2026-01-04 17:08:46,vangen: to catch,Past Singular,vong,ving
+2026-01-04 17:09:00,varen: to sail,Past Singular,voor,voer
+2026-01-04 17:09:03,varen: to sail,Participle,gevoeren,gevaren
+2026-01-04 17:09:26,vallen: to fall,Auxiliary,hebben,zijn
+2026-01-04 17:09:32,vechten: to fight,Past Singular,vecht,vocht
+2026-01-04 17:10:40,dragen: to carry,Past Singular,groeg,droeg
+2026-01-04 17:10:49,dragen: to carry,Participle,gedraag,gedragen
+2026-01-04 17:11:14,verliezen: to lose,Past Singular,verloos,verloor
+2026-01-04 17:11:35,vertrekken: to leave,Participle,vertrok,vertrokken
+2026-01-04 17:11:37,vertrekken: to leave,Auxiliary,hebben,zijn
+2026-01-04 17:12:11,verdwijnen: to disappear,Past Singular,versween,verdween
+2026-01-04 17:12:18,verdwijnen: to disappear,Auxiliary,hebben,zijn
+2026-01-04 17:12:29,zwemmen: to swim,Participle,gezwam,gezwommen
+2026-01-04 17:12:48,zeggen: to say,Participle,gezeggen,gezegd
+2026-01-04 17:12:54,zitten: to sit,Past Plural,zatten,zaten
+2026-01-04 17:13:00,zitten: to sit,Participle,gezet,gezeten
+2026-01-04 17:13:13,mogen: to like,Past Singular,macht,mocht
+2026-01-04 17:13:17,mogen: to like,Participle,gemacht,gemoogd

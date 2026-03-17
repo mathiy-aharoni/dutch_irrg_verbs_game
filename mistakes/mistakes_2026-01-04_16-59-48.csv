@@ -1,0 +1,47 @@
+timestamp,infinitive,category,user_input,correct_answer
+2026-01-04 16:49:31,duiken: to dive,Past Singular,duikt,dook
+2026-01-04 16:49:52,verdwijnen: to disappear,Auxiliary,hebben,zijn
+2026-01-04 16:50:21,gaan: to go,Auxiliary,hebben,zijn
+2026-01-04 16:50:43,verlaten: to leave,Past Plural,verloren,verlieten
+2026-01-04 16:50:46,verlaten: to leave,Participle,verloren,verlaten
+2026-01-04 16:51:10,klimmen: to climb,Participle,geklam,geklommen
+2026-01-04 16:51:24,schrikken: to scare,Auxiliary,hebben,zijn
+2026-01-04 16:51:30,zenden: to send,Past Singular,zand,zond
+2026-01-04 16:51:49,kunnen: to be able,Past Singular,kund,kon
+2026-01-04 16:51:55,kunnen: to be able,Past Plural,konnen,konden
+2026-01-04 16:52:07,springen: to jump,Participle,gesprong,gesprongen
+2026-01-04 16:52:20,liggen: to lie,Participle,gelaag,gelegen
+2026-01-04 16:52:43,schijnen: to shine,Participle,gescheen,geschenen
+2026-01-04 16:52:57,liegen: to lie (to tell a lie),Past Singular,liegd,loog
+2026-01-04 16:53:10,beginnen: to begin,Auxiliary,hebben,zijn
+2026-01-04 16:53:14,steken: to sting,Past Singular,stiek,stak
+2026-01-04 16:53:27,mogen: to like,Participle,gemogen,gemoogd
+2026-01-04 16:53:37,verliezen: to lose,Past Singular,verlies,verloor
+2026-01-04 16:53:46,zien: to see,Past Singular,zoon,zag
+2026-01-04 16:54:11,dragen: to carry,Participle,gedroog,gedragen
+2026-01-04 16:54:54,vallen: to fall,Participle,gevollen,gevallen
+2026-01-04 16:54:58,vallen: to fall,Auxiliary,hebben,zijn
+2026-01-04 16:55:17,zwemmen: to swim,Participle,gezwam,gezwommen
+2026-01-04 16:55:41,weten: to know,Past Singular,wees,wist
+2026-01-04 16:55:51,moeten: to have to,Past Singular,mocht,moest
+2026-01-04 16:55:57,moeten: to have to,Participle,gemaag,gemoeten
+2026-01-04 16:56:05,sterven: to die,Past Plural,stireven,stierven
+2026-01-04 16:56:11,sterven: to die,Auxiliary,hebben,zijn
+2026-01-04 16:56:28,varen: to sail,Past Singular,voor,voer
+2026-01-04 16:56:48,stelen: to steal,Participle,gestelen,gestolen
+2026-01-04 16:57:15,vechten: to fight,Participle,gevechten,gevochten
+2026-01-04 16:57:26,vertrekken: to leave,Auxiliary,hebben,zijn
+2026-01-04 16:57:31,bewegen: to move,Past Singular,bewwog,bewoog
+2026-01-04 16:57:54,vangen: to catch,Past Singular,vong,ving
+2026-01-04 16:57:58,vangen: to catch,Participle,gevong,gevangen
+2026-01-04 16:58:10,zitten: to sit,Participle,gezaten,gezeten
+2026-01-04 16:58:36,worden: to become,Participle,geweest,geworden
+2026-01-04 16:58:38,worden: to become,Auxiliary,hebben,zijn
+2026-01-04 16:58:47,bergen: to save,Participle,gebergen,geborgen
+2026-01-04 16:58:59,bezoeken: to visit,Past Singular,zocht,bezocht
+2026-01-04 16:59:07,bezoeken: to visit,Participle,bezochten,bezocht
+2026-01-04 16:59:11,zeggen: to say,Past Singular,zag,zei
+2026-01-04 16:59:16,zeggen: to say,Past Plural,zeien,zeiden
+2026-01-04 16:59:24,zeggen: to say,Participle,gezoen,gezegd
+2026-01-04 16:59:35,zijn: to be,Auxiliary,hebben,zijn
+2026-01-04 16:59:45,vergeten: to forget,Participle,vergaten,vergeten

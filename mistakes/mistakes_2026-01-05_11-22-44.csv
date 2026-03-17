@@ -1,0 +1,38 @@
+timestamp,infinitive,category,user_input,correct_answer
+2026-01-05 10:01:42,wassen: to wash,Past Singular,wast,waste
+2026-01-05 10:18:06,vechten: to fight,Participle,gevocht,gevochten
+2026-01-05 10:18:42,brengen: to bring,Past Singular,brong,bracht
+2026-01-05 10:24:30,zitten: to sit,Participle,gezaten,gezeten
+2026-01-05 10:24:44,vliegen: to fly,Past Singular,vloeg,vloog
+2026-01-05 10:24:55,vliegen: to fly,Participle,gevloog,gevlogen
+2026-01-05 10:26:54,verdwijnen: to disappear,Auxiliary,hebben,zijn
+2026-01-05 10:27:58,varen: to sail,Participle,gevoeren,gevaren
+2026-01-05 10:30:26,kunnen: to be able,Past Plural,kunden,konden
+2026-01-05 10:30:34,bergen: to save,Past Singular,bracht,borg
+2026-01-05 10:32:58,genezen: to convalesce,Participle,genazen,genezen
+2026-01-05 10:33:44,zijn: to be,Auxiliary,hebben,zijn
+2026-01-05 10:34:29,vallen: to fall,Auxiliary,hebben,zijn
+2026-01-05 10:37:38,dringen: to push,Participle,gedrong,gedrongen
+2026-01-05 10:37:52,dragen: to carry,Participle,gedroegen,gedragen
+2026-01-05 10:38:06,vertrekken: to leave,Auxiliary,hebben,zijn
+2026-01-05 10:38:13,liggen: to lie,Participle,gelagen,gelegen
+2026-01-05 10:38:49,zenden: to send,Past Singular,zend,zond
+2026-01-05 10:38:50,zenden: to send,Past Plural,zenden,zonden
+2026-01-05 10:41:29,willen: to want,Auxiliary,zijn,hebben
+2026-01-05 10:42:52,blijven: to stay,Auxiliary,hebben,zijn
+2026-01-05 10:43:11,beginnen: to begin,Auxiliary,hebben,zijn
+2026-01-05 10:43:14,vangen: to catch,Past Singular,vong,ving
+2026-01-05 10:43:18,vangen: to catch,Participle,gevongen,gevangen
+2026-01-05 10:43:30,springen: to jump,Participle,gesprong,gesprongen
+2026-01-05 10:45:24,houden: to hold,Auxiliary,zijn,hebben
+2026-01-05 10:45:47,verlaten: to leave,Past Singular,verloos,verliet
+2026-01-05 10:46:08,ontvangen: to receive,Past Singular,ontvong,ontving
+2026-01-05 10:46:13,ontvangen: to receive,Participle,ontvong,ontvangen
+2026-01-05 10:48:53,binden: to bind,Past Singular,bood,bond
+2026-01-05 10:49:16,moeten: to have to,Participle,gemoogd,gemoeten
+2026-01-05 11:15:50,duiken: to dive,Past Singular,duik,dook
+2026-01-05 11:16:19,vergeten: to forget,Past Singular,vergaten,vergat
+2026-01-05 11:16:23,vergeten: to forget,Participle,vergaten,vergeten
+2026-01-05 11:16:57,schrikken: to scare,Auxiliary,hebben,zijn
+2026-01-05 11:18:04,bezoeken: to visit,Participle,bezochten,bezocht
+2026-01-05 11:22:33,weten: to know,Past Singular,wies,wist
